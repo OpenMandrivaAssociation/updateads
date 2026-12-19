@@ -1,7 +1,7 @@
 Summary:	Update BIND ad server listings
 Name:		updateads
 Version:	1.0
-Release:	6
+Release:	7
 License:	BSD-like
 Group:		Monitoring
 URL:		https://prefetch.net/code/updateads.pl.html
